@@ -1,0 +1,14 @@
+npm init -y
+
+npm install express nodemon mongoose body-parser
+
+
+
+https://github.com/awhanray-05/Basic-reg-form.git
+https://github.com/awhanray-05/Boiler-2.git
+https://github.com/awhanray-05/Documentation-Web.git
+https://github.com/awhanray-05/boiler.git
+
+
+
+unset HISTFILE
